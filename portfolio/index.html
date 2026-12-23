@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <strong>MyPortfolio</strong><br>
+
+    <span>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button">Dark mode</button>
+    </span>
+  </nav>
+
+  <main>
+    <header id="home">
+      <div>
+        <p>Hi, I’m</p>
+        <h1>Dharna Sahu</h1>
+        <h2>Web Developer in Training</h2>
+        <p>I build clean, friendly, and responsive web pages.</p>
+
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn light" href="#contact">Contact me</a>
+      </div>
+
+      <img src="photo.jpg" alt="Portrait of Your Name">
+    </header>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>
+        I am curious about how websites work and enjoy learning by making
+        small projects.
+      </p>
+      <button class="btn" id="hello" type="button">Say hello</button>
+      <span id="msg" aria-live="polite"></span>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <p>
+        B.Tech(CSE), Rungta International Skills University<br>
+        Class 12, Completed (91.40%)<br>
+        Class 10, Completed (94.33%)
+      </p>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="chips">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Web Development</li>
+        <li>Problem Solving</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Featured Projects</h2>
+
+      <div class="cards">
+        <a href="../2-registration/registration.html">
+          Registration with live progress
+        </a><br>
+        <a href="../3-college/index.html">
+          College website
+        </a><br>
+        <a href="../4-calculator/index.html">
+          Keypad calculator
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>Email: you@example.com</p>
+      <p>Connect with me on <a href="https://www.linkedin.com/in/dharnasahu072" target="_blank">LinkedIn</a>.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

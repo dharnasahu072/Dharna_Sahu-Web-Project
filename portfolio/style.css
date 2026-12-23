@@ -1,0 +1,94 @@
+.site-nav {
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.nav-links {
+  justify-content: center;
+}
+
+.hero {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-copy > .eyebrow,
+.hero-actions {
+  justify-content: center;
+}
+
+.hero-description {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.hero-visual {
+  justify-self: center;
+}
+
+.content-section,
+.contact-section {
+  text-align: center;
+}
+
+.section-heading {
+  display: block;
+}
+
+.about-content {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.education-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.education-item {
+  grid-template-columns: 1fr;
+  gap: 6px;
+  text-align: center;
+}
+
+.item-arrow {
+  display: none;
+}
+
+.skill-list,
+.project-grid {
+  justify-content: center;
+}
+
+.skill-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.project-card {
+  align-items: center;
+  text-align: center;
+}
+
+.site-footer {
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+#home img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  margin: 24px auto 0;
+  border: 5px solid var(--card, #ffffff);
+  border-radius: 50%;
+  object-fit: cover;
+}

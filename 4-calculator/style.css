@@ -1,0 +1,7 @@
+body{margin:0;background:#424242;font-family:Arial,sans-serif;display:flex;justify-content:center;padding:20px}
+main{background:linear-gradient(120deg,#b5b5b5,#d8d8d8);padding:20px;border-radius:6px;width:300px;box-shadow:0 8px 20px #000a;text-align:center}
+input,output{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;font-size:18px;border:2px solid #fff;border-radius:5px;box-shadow:inset 0 0 8px #777}
+output{background:#fff;text-align:right;min-height:48px}
+#keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+button{padding:16px 0;font-size:20px;font-weight:bold;border:1px solid #999;border-radius:6px;background:#e8e8e8}
+.op{background:#333;color:#fff}.clear{background:#c40000;color:#fff}button:active{transform:translateY(2px)}

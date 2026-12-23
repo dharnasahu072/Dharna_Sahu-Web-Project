@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join a Workshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student Registration</h1>
+
+    <progress id="bar" max="6" value="0" aria-label="Form completion"></progress>
+
+    <form id="form">
+      <label>
+        Full name
+        <input id="name" name="name" type="text" required>
+      </label>
+
+      <label>
+        Email
+        <input name="email" type="email" required>
+      </label>
+
+      <label>
+        Phone
+        <input
+          name="phone"
+          type="tel"
+          pattern="[0-9]{10}"
+          title="Enter a 10-digit phone number"
+          required
+        >
+      </label>
+
+      <label>
+        Date of birth
+        <input name="dateOfBirth" type="date" required>
+      </label>
+
+      <fieldset>
+        <legend>Gender</legend>
+
+        <label>
+          <input type="radio" name="g" value="Female" required>
+          Female
+        </label>
+
+        <label>
+          <input type="radio" name="g" value="Male">
+          Male
+        </label>
+
+        <label>
+          <input type="radio" name="g" value="Other">
+          Other
+        </label>
+      </fieldset>
+
+      <label>
+        Course
+        <select id="course" name="course" required>
+          <option value="">Select course</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Data Science">Data Science</option>
+          <option value="Cyber Security">Cyber Security</option>
+        </select>
+      </label>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <p id="pass" role="status" hidden></p>
+
+    <h2>Registered Students</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Roll no.</th>
+          <th scope="col">Course</th>
+        </tr>
+      </thead>
+      <tbody id="list">
+        <tr>
+          <td>Neha Patel</td>
+          <td>201</td>
+          <td>Data Science</td>
+        </tr>
+        <tr>
+          <td>Karan Das</td>
+          <td>202</td>
+          <td>Web Development</td>
+        </tr>
+        <tr>
+          <td>Sana Khan</td>
+          <td>203</td>
+          <td>Cyber Security</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:#f4f7ee;color:#1f3020;text-align:center}
+nav{background:#24462a;padding:14px}nav a{color:#fff;margin:0 10px;text-decoration:none;padding:4px}nav a:hover{background:#d9e86b;color:#24462a}
+header{background:#d9e86b;padding:40px 16px}h1,h2{font-family:Georgia,serif}
+section{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;padding:16px}
+article{background:#fff;border:2px solid #24462a;border-radius:18px 0;padding:16px;min-width:220px}footer{padding:20px}
